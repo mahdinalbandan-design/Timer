@@ -1,0 +1,48 @@
+
+.main{
+    width:100% ;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: black;
+}
+
+
+.timer {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    box-shadow:  0 0 50px white;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background: black;
+    color: chocolate;
+}
+
+
+.curv {
+    width: 50px;
+    height: 50px;
+    border-radius:50%;
+    border: 50px;
+    background-color: wheat;
+    margin: 10px;
+    cursor: pointer;;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+ 
+}
+
+.btn_1{
+    margin: 10px;
+}
+.btn_2{
+    margin: 10px;
+}
+.btn_3{
+    margin: 10px;
+}
